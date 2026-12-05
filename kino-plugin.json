@@ -1,1 +1,678 @@
-{"id":"susejing-nte-clean-part3","name":"Susejing NTE Clean Part 3","version":"1.3.3","apiVersion":26,"entry":"plugin.js","icon":"icon.png","description":"Temas Neverness to Everness (solo imágenes correctas) - Part 3. Colores oscuros y elegantes por personaje. Logo NTE.","author":"Susejing","homepage":"https://github.com/Susejing/Susejing-Themes-NTE-Part3","hosts":[],"categories":["themes"],"appThemes":[{"id":"nte-c017-final-azure","name":{"es":"NTE • Final Azure","en":"NTE • Final Azure"},"colors":{"accent":"#0369A1","onAccent":"#F0F9FF","background":"#040A12","surface":"#0A1220","surfaceHigh":"#121C2C","railPanel":"#060E18","textPrimary":"#E0F2FE","textSecondary":"#7DD3FC","focus":"#0EA5E9","onFocus":"#041018","outline":"#0C4A6E","border":"#0369A1"},"background":{"image":{"asset":"nte-c017","fit":"top","dim":0.53}},"shape":{"cardRadius":12,"buttonRadius":14,"heroRadius":16},"style":{"gloss":0.3},"layout":{"hero":"framed","rail":"floating"},"assets":[{"id":"nte-c017","path":"017.webp","sha256":"4195ed33ba89f641a701b8788b15dd814b7d9508f5938e35a63f1c2e2c15c0ba","bytes":138022}],"adjustable":{"background":true},"logo":{"wordmark":{"size":[100,36],"paths":[{"d":"M4 4h6v28H4zM22 4h6v28h-6zM10 4h6l12 28h-6zM32 4h28v6H32zM42 4h8v28h-8zM66 4h6v28h-6zM66 4h24v6H66zM66 15h18v6H66zM66 26h24v6H66z","fill":"textPrimary"}]},"mark":{"size":[36,36],"paths":[{"d":"M2 2h32v32H2z","fill":"accent"},{"d":"M8 8h6v20H8zM22 8h6v20h-6zM14 8h6l8 20h-6z","fill":"#040A12"}]}}},{"id":"nte-c018-soft-lilac","name":{"es":"NTE • Soft Lilac","en":"NTE • Soft Lilac"},"colors":{"accent":"#6B21A8","onAccent":"#F3E8FF","background":"#08060C","surface":"#120E18","surfaceHigh":"#1C1624","railPanel":"#0A0810","textPrimary":"#F3E8FF","textSecondary":"#D8B4FE","focus":"#A855F7","onFocus":"#1A0A20","outline":"#4C1D95","border":"#6B21A8"},"background":{"image":{"asset":"nte-c018","fit":"top","dim":0.54}},"shape":{"cardRadius":12,"buttonRadius":14,"heroRadius":16},"style":{"gloss":0.3},"layout":{"hero":"framed","rail":"floating"},"assets":[{"id":"nte-c018","path":"018.webp","sha256":"82475e003e42af5b122c61c8101b452069a5886c465c9ea0cef15adb78a5caf0","bytes":127520}],"adjustable":{"background":true},"logo":{"wordmark":{"size":[100,36],"paths":[{"d":"M4 4h6v28H4zM22 4h6v28h-6zM10 4h6l12 28h-6zM32 4h28v6H32zM42 4h8v28h-8zM66 4h6v28h-6zM66 4h24v6H66zM66 15h18v6H66zM66 26h24v6H66z","fill":"textPrimary"}]},"mark":{"size":[36,36],"paths":[{"d":"M2 2h32v32H2z","fill":"accent"},{"d":"M8 8h6v20H8zM22 8h6v20h-6zM14 8h6l8 20h-6z","fill":"#08060C"}]}}},{"id":"nte-c019-lavender-night","name":{"es":"NTE • Lavender Night","en":"NTE • Lavender Night"},"colors":{"accent":"#6B21A8","onAccent":"#F3E8FF","background":"#08060C","surface":"#120E18","surfaceHigh":"#1C1624","railPanel":"#0A0810","textPrimary":"#F3E8FF","textSecondary":"#D8B4FE","focus":"#A855F7","onFocus":"#1A0A20","outline":"#4C1D95","border":"#6B21A8"},"background":{"image":{"asset":"nte-c019","fit":"top","dim":0.55}},"shape":{"cardRadius":12,"buttonRadius":14,"heroRadius":16},"style":{"gloss":0.3},"layout":{"hero":"framed","rail":"floating"},"assets":[{"id":"nte-c019","path":"019.webp","sha256":"ba694c4099b7cdc300a24ea567f840462099c66c4713cbe62afbd70672053575","bytes":115062}],"adjustable":{"background":true},"logo":{"wordmark":{"size":[100,36],"paths":[{"d":"M4 4h6v28H4zM22 4h6v28h-6zM10 4h6l12 28h-6zM32 4h28v6H32zM42 4h8v28h-8zM66 4h6v28h-6zM66 4h24v6H66zM66 15h18v6H66zM66 26h24v6H66z","fill":"textPrimary"}]},"mark":{"size":[36,36],"paths":[{"d":"M2 2h32v32H2z","fill":"accent"},{"d":"M8 8h6v20H8zM22 8h6v20h-6zM14 8h6l8 20h-6z","fill":"#08060C"}]}}},{"id":"nte-c020-rose-ember","name":{"es":"NTE • Rose Ember","en":"NTE • Rose Ember"},"colors":{"accent":"#BE185D","onAccent":"#FDF2F8","background":"#0C060A","surface":"#160C14","surfaceHigh":"#22141C","railPanel":"#0E080C","textPrimary":"#FCE7F3","textSecondary":"#F9A8D4","focus":"#DB2777","onFocus":"#1A0A12","outline":"#9D174D","border":"#BE185D"},"background":{"image":{"asset":"nte-c020","fit":"top","dim":0.55}},"shape":{"cardRadius":12,"buttonRadius":14,"heroRadius":16},"style":{"gloss":0.3},"layout":{"hero":"framed","rail":"floating"},"assets":[{"id":"nte-c020","path":"020.webp","sha256":"0c3042791389a18791add751a01aaf00dc0100ebe8fd18a783dca7e3b73952e3","bytes":126770}],"adjustable":{"background":true},"logo":{"wordmark":{"size":[100,36],"paths":[{"d":"M4 4h6v28H4zM22 4h6v28h-6zM10 4h6l12 28h-6zM32 4h28v6H32zM42 4h8v28h-8zM66 4h6v28h-6zM66 4h24v6H66zM66 15h18v6H66zM66 26h24v6H66z","fill":"textPrimary"}]},"mark":{"size":[36,36],"paths":[{"d":"M2 2h32v32H2z","fill":"accent"},{"d":"M8 8h6v20H8zM22 8h6v20h-6zM14 8h6l8 20h-6z","fill":"#0C060A"}]}}},{"id":"nte-c021-final-crimson","name":{"es":"NTE • Final Crimson","en":"NTE • Final Crimson"},"colors":{"accent":"#B91C1C","onAccent":"#FEF2F2","background":"#080404","surface":"#120808","surfaceHigh":"#1C1010","railPanel":"#0A0404","textPrimary":"#FEE2E2","textSecondary":"#FECACA","focus":"#EF4444","onFocus":"#1A0505","outline":"#7F1D1D","border":"#991B1B"},"background":{"image":{"asset":"nte-c021","fit":"top","dim":0.58}},"shape":{"cardRadius":12,"buttonRadius":14,"heroRadius":16},"style":{"gloss":0.3},"layout":{"hero":"framed","rail":"floating"},"assets":[{"id":"nte-c021","path":"021.webp","sha256":"68a4788ffa8c283eb9b90672e6b158246f33690fc128d60d4a7dd1e687c8df79","bytes":310040}],"adjustable":{"background":true},"logo":{"wordmark":{"size":[100,36],"paths":[{"d":"M4 4h6v28H4zM22 4h6v28h-6zM10 4h6l12 28h-6zM32 4h28v6H32zM42 4h8v28h-8zM66 4h6v28h-6zM66 4h24v6H66zM66 15h18v6H66zM66 26h24v6H66z","fill":"textPrimary"}]},"mark":{"size":[36,36],"paths":[{"d":"M2 2h32v32H2z","fill":"accent"},{"d":"M8 8h6v20H8zM22 8h6v20h-6zM14 8h6l8 20h-6z","fill":"#080404"}]}}},{"id":"nte-c022-soft-peach","name":{"es":"NTE • Soft Peach","en":"NTE • Soft Peach"},"colors":{"accent":"#BE185D","onAccent":"#FDF2F8","background":"#0C060A","surface":"#160C14","surfaceHigh":"#22141C","railPanel":"#0E080C","textPrimary":"#FCE7F3","textSecondary":"#F9A8D4","focus":"#DB2777","onFocus":"#1A0A12","outline":"#9D174D","border":"#BE185D"},"background":{"image":{"asset":"nte-c022","fit":"top","dim":0.54}},"shape":{"cardRadius":12,"buttonRadius":14,"heroRadius":16},"style":{"gloss":0.3},"layout":{"hero":"framed","rail":"floating"},"assets":[{"id":"nte-c022","path":"022.webp","sha256":"bd7955e6e0223d856a8aadf6806f4ab83618a0225d58b382fa0a87876e6ef4d8","bytes":125114}],"adjustable":{"background":true},"logo":{"wordmark":{"size":[100,36],"paths":[{"d":"M4 4h6v28H4zM22 4h6v28h-6zM10 4h6l12 28h-6zM32 4h28v6H32zM42 4h8v28h-8zM66 4h6v28h-6zM66 4h24v6H66zM66 15h18v6H66zM66 26h24v6H66z","fill":"textPrimary"}]},"mark":{"size":[36,36],"paths":[{"d":"M2 2h32v32H2z","fill":"accent"},{"d":"M8 8h6v20H8zM22 8h6v20h-6zM14 8h6l8 20h-6z","fill":"#0C060A"}]}}},{"id":"nte-c023-crimson-pulse","name":{"es":"NTE • Crimson Pulse","en":"NTE • Crimson Pulse"},"colors":{"accent":"#9F1239","onAccent":"#FFF1F2","background":"#080406","surface":"#14080C","surfaceHigh":"#1E1014","railPanel":"#0A0408","textPrimary":"#FFE4E6","textSecondary":"#FECDD3","focus":"#E11D48","onFocus":"#1A0508","outline":"#9F1239","border":"#BE123C"},"background":{"image":{"asset":"nte-c023","fit":"top","dim":0.56}},"shape":{"cardRadius":12,"buttonRadius":14,"heroRadius":16},"style":{"gloss":0.3},"layout":{"hero":"framed","rail":"floating"},"assets":[{"id":"nte-c023","path":"023.webp","sha256":"da5e110b6aef121e296ae92d758129c5860df120d32366c493fe29c72079dcce","bytes":113422}],"adjustable":{"background":true},"logo":{"wordmark":{"size":[100,36],"paths":[{"d":"M4 4h6v28H4zM22 4h6v28h-6zM10 4h6l12 28h-6zM32 4h28v6H32zM42 4h8v28h-8zM66 4h6v28h-6zM66 4h24v6H66zM66 15h18v6H66zM66 26h24v6H66z","fill":"textPrimary"}]},"mark":{"size":[36,36],"paths":[{"d":"M2 2h32v32H2z","fill":"accent"},{"d":"M8 8h6v20H8zM22 8h6v20h-6zM14 8h6l8 20h-6z","fill":"#080406"}]}}},{"id":"nte-c024-golden-veil","name":{"es":"NTE • Golden Veil","en":"NTE • Golden Veil"},"colors":{"accent":"#B45309","onAccent":"#FFFBEB","background":"#0A0804","surface":"#161208","surfaceHigh":"#221A0C","railPanel":"#0C0A06","textPrimary":"#FEF3C7","textSecondary":"#FCD34D","focus":"#D97706","onFocus":"#1A0A00","outline":"#92400E","border":"#B45309"},"background":{"image":{"asset":"nte-c024","fit":"top","dim":0.54}},"shape":{"cardRadius":12,"buttonRadius":14,"heroRadius":16},"style":{"gloss":0.3},"layout":{"hero":"framed","rail":"floating"},"assets":[{"id":"nte-c024","path":"024.webp","sha256":"4935fbb72ad5f585890347d7b7303ea27491a5aa1170e966123395314378e35a","bytes":120242}],"adjustable":{"background":true},"logo":{"wordmark":{"size":[100,36],"paths":[{"d":"M4 4h6v28H4zM22 4h6v28h-6zM10 4h6l12 28h-6zM32 4h28v6H32zM42 4h8v28h-8zM66 4h6v28h-6zM66 4h24v6H66zM66 15h18v6H66zM66 26h24v6H66z","fill":"textPrimary"}]},"mark":{"size":[36,36],"paths":[{"d":"M2 2h32v32H2z","fill":"accent"},{"d":"M8 8h6v20H8zM22 8h6v20h-6zM14 8h6l8 20h-6z","fill":"#0A0804"}]}}}]}
+{
+  "id": "susejing-nte-clean-part3",
+  "name": "Susejing NTE Clean Part 3",
+  "version": "1.4.0",
+  "apiVersion": 26,
+  "entry": "plugin.js",
+  "icon": "icon.png",
+  "description": "Temas Neverness to Everness (solo imágenes correctas) - Part 3. Colores oscuros y elegantes por personaje. Logo NTE.",
+  "author": "Susejing",
+  "homepage": "https://github.com/Susejing/Susejing-Themes-NTE-Part3",
+  "hosts": [],
+  "categories": [
+    "themes"
+  ],
+  "appThemes": [
+    {
+      "id": "nte-c017-final-azure",
+      "name": {
+        "es": "NTE • Final Azure",
+        "en": "NTE • Final Azure"
+      },
+      "colors": {
+        "accent": "#0369A1",
+        "onAccent": "#F0F9FF",
+        "background": "#040A12",
+        "surface": "#0A1220",
+        "surfaceHigh": "#121C2C",
+        "railPanel": "#060E18",
+        "textPrimary": "#E0F2FE",
+        "textSecondary": "#7DD3FC",
+        "focus": "#0EA5E9",
+        "onFocus": "#041018",
+        "outline": "#0C4A6E",
+        "border": "#0369A1"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-c017",
+          "fit": "top",
+          "dim": 0.53
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "nte-c017",
+          "path": "017.webp",
+          "sha256": "4195ed33ba89f641a701b8788b15dd814b7d9508f5938e35a63f1c2e2c15c0ba",
+          "bytes": 138022
+        }
+      ],
+      "adjustable": {
+        "background": true
+      },
+      "logo": {
+        "wordmark": {
+          "size": [
+            100,
+            36
+          ],
+          "paths": [
+            {
+              "d": "M4 4h6v28H4zM22 4h6v28h-6zM10 4h6l12 28h-6zM32 4h28v6H32zM42 4h8v28h-8zM66 4h6v28h-6zM66 4h24v6H66zM66 15h18v6H66zM66 26h24v6H66z",
+              "fill": "textPrimary"
+            }
+          ]
+        },
+        "mark": {
+          "size": [
+            36,
+            36
+          ],
+          "paths": [
+            {
+              "d": "M2 2h32v32H2z",
+              "fill": "accent"
+            },
+            {
+              "d": "M8 8h6v20H8zM22 8h6v20h-6zM14 8h6l8 20h-6z",
+              "fill": "#040A12"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nte-c018-soft-lilac",
+      "name": {
+        "es": "NTE • Soft Lilac",
+        "en": "NTE • Soft Lilac"
+      },
+      "colors": {
+        "accent": "#6B21A8",
+        "onAccent": "#F3E8FF",
+        "background": "#08060C",
+        "surface": "#120E18",
+        "surfaceHigh": "#1C1624",
+        "railPanel": "#0A0810",
+        "textPrimary": "#F3E8FF",
+        "textSecondary": "#D8B4FE",
+        "focus": "#A855F7",
+        "onFocus": "#1A0A20",
+        "outline": "#4C1D95",
+        "border": "#6B21A8"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-c018",
+          "fit": "top",
+          "dim": 0.54
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "nte-c018",
+          "path": "018.webp",
+          "sha256": "82475e003e42af5b122c61c8101b452069a5886c465c9ea0cef15adb78a5caf0",
+          "bytes": 127520
+        }
+      ],
+      "adjustable": {
+        "background": true
+      },
+      "logo": {
+        "wordmark": {
+          "size": [
+            100,
+            36
+          ],
+          "paths": [
+            {
+              "d": "M4 4h6v28H4zM22 4h6v28h-6zM10 4h6l12 28h-6zM32 4h28v6H32zM42 4h8v28h-8zM66 4h6v28h-6zM66 4h24v6H66zM66 15h18v6H66zM66 26h24v6H66z",
+              "fill": "textPrimary"
+            }
+          ]
+        },
+        "mark": {
+          "size": [
+            36,
+            36
+          ],
+          "paths": [
+            {
+              "d": "M2 2h32v32H2z",
+              "fill": "accent"
+            },
+            {
+              "d": "M8 8h6v20H8zM22 8h6v20h-6zM14 8h6l8 20h-6z",
+              "fill": "#08060C"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nte-c019-lavender-night",
+      "name": {
+        "es": "NTE • Lavender Night",
+        "en": "NTE • Lavender Night"
+      },
+      "colors": {
+        "accent": "#6B21A8",
+        "onAccent": "#F3E8FF",
+        "background": "#08060C",
+        "surface": "#120E18",
+        "surfaceHigh": "#1C1624",
+        "railPanel": "#0A0810",
+        "textPrimary": "#F3E8FF",
+        "textSecondary": "#D8B4FE",
+        "focus": "#A855F7",
+        "onFocus": "#1A0A20",
+        "outline": "#4C1D95",
+        "border": "#6B21A8"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-c019",
+          "fit": "top",
+          "dim": 0.55
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "nte-c019",
+          "path": "019.webp",
+          "sha256": "ba694c4099b7cdc300a24ea567f840462099c66c4713cbe62afbd70672053575",
+          "bytes": 115062
+        }
+      ],
+      "adjustable": {
+        "background": true
+      },
+      "logo": {
+        "wordmark": {
+          "size": [
+            100,
+            36
+          ],
+          "paths": [
+            {
+              "d": "M4 4h6v28H4zM22 4h6v28h-6zM10 4h6l12 28h-6zM32 4h28v6H32zM42 4h8v28h-8zM66 4h6v28h-6zM66 4h24v6H66zM66 15h18v6H66zM66 26h24v6H66z",
+              "fill": "textPrimary"
+            }
+          ]
+        },
+        "mark": {
+          "size": [
+            36,
+            36
+          ],
+          "paths": [
+            {
+              "d": "M2 2h32v32H2z",
+              "fill": "accent"
+            },
+            {
+              "d": "M8 8h6v20H8zM22 8h6v20h-6zM14 8h6l8 20h-6z",
+              "fill": "#08060C"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nte-c020-rose-ember",
+      "name": {
+        "es": "NTE • Rose Ember",
+        "en": "NTE • Rose Ember"
+      },
+      "colors": {
+        "accent": "#BE185D",
+        "onAccent": "#FDF2F8",
+        "background": "#0C060A",
+        "surface": "#160C14",
+        "surfaceHigh": "#22141C",
+        "railPanel": "#0E080C",
+        "textPrimary": "#FCE7F3",
+        "textSecondary": "#F9A8D4",
+        "focus": "#DB2777",
+        "onFocus": "#1A0A12",
+        "outline": "#9D174D",
+        "border": "#BE185D"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-c020",
+          "fit": "top",
+          "dim": 0.55
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "nte-c020",
+          "path": "020.webp",
+          "sha256": "0c3042791389a18791add751a01aaf00dc0100ebe8fd18a783dca7e3b73952e3",
+          "bytes": 126770
+        }
+      ],
+      "adjustable": {
+        "background": true
+      },
+      "logo": {
+        "wordmark": {
+          "size": [
+            100,
+            36
+          ],
+          "paths": [
+            {
+              "d": "M4 4h6v28H4zM22 4h6v28h-6zM10 4h6l12 28h-6zM32 4h28v6H32zM42 4h8v28h-8zM66 4h6v28h-6zM66 4h24v6H66zM66 15h18v6H66zM66 26h24v6H66z",
+              "fill": "textPrimary"
+            }
+          ]
+        },
+        "mark": {
+          "size": [
+            36,
+            36
+          ],
+          "paths": [
+            {
+              "d": "M2 2h32v32H2z",
+              "fill": "accent"
+            },
+            {
+              "d": "M8 8h6v20H8zM22 8h6v20h-6zM14 8h6l8 20h-6z",
+              "fill": "#0C060A"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nte-c021-final-crimson",
+      "name": {
+        "es": "NTE • Final Crimson",
+        "en": "NTE • Final Crimson"
+      },
+      "colors": {
+        "accent": "#B91C1C",
+        "onAccent": "#FEF2F2",
+        "background": "#080404",
+        "surface": "#120808",
+        "surfaceHigh": "#1C1010",
+        "railPanel": "#0A0404",
+        "textPrimary": "#FEE2E2",
+        "textSecondary": "#FECACA",
+        "focus": "#EF4444",
+        "onFocus": "#1A0505",
+        "outline": "#7F1D1D",
+        "border": "#991B1B"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-c021",
+          "fit": "top",
+          "dim": 0.58
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "nte-c021",
+          "path": "021.webp",
+          "sha256": "68a4788ffa8c283eb9b90672e6b158246f33690fc128d60d4a7dd1e687c8df79",
+          "bytes": 310040
+        }
+      ],
+      "adjustable": {
+        "background": true
+      },
+      "logo": {
+        "wordmark": {
+          "size": [
+            100,
+            36
+          ],
+          "paths": [
+            {
+              "d": "M4 4h6v28H4zM22 4h6v28h-6zM10 4h6l12 28h-6zM32 4h28v6H32zM42 4h8v28h-8zM66 4h6v28h-6zM66 4h24v6H66zM66 15h18v6H66zM66 26h24v6H66z",
+              "fill": "textPrimary"
+            }
+          ]
+        },
+        "mark": {
+          "size": [
+            36,
+            36
+          ],
+          "paths": [
+            {
+              "d": "M2 2h32v32H2z",
+              "fill": "accent"
+            },
+            {
+              "d": "M8 8h6v20H8zM22 8h6v20h-6zM14 8h6l8 20h-6z",
+              "fill": "#080404"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nte-c022-soft-peach",
+      "name": {
+        "es": "NTE • Soft Peach",
+        "en": "NTE • Soft Peach"
+      },
+      "colors": {
+        "accent": "#BE185D",
+        "onAccent": "#FDF2F8",
+        "background": "#0C060A",
+        "surface": "#160C14",
+        "surfaceHigh": "#22141C",
+        "railPanel": "#0E080C",
+        "textPrimary": "#FCE7F3",
+        "textSecondary": "#F9A8D4",
+        "focus": "#DB2777",
+        "onFocus": "#1A0A12",
+        "outline": "#9D174D",
+        "border": "#BE185D"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-c022",
+          "fit": "top",
+          "dim": 0.54
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "nte-c022",
+          "path": "022.webp",
+          "sha256": "bd7955e6e0223d856a8aadf6806f4ab83618a0225d58b382fa0a87876e6ef4d8",
+          "bytes": 125114
+        }
+      ],
+      "adjustable": {
+        "background": true
+      },
+      "logo": {
+        "wordmark": {
+          "size": [
+            100,
+            36
+          ],
+          "paths": [
+            {
+              "d": "M4 4h6v28H4zM22 4h6v28h-6zM10 4h6l12 28h-6zM32 4h28v6H32zM42 4h8v28h-8zM66 4h6v28h-6zM66 4h24v6H66zM66 15h18v6H66zM66 26h24v6H66z",
+              "fill": "textPrimary"
+            }
+          ]
+        },
+        "mark": {
+          "size": [
+            36,
+            36
+          ],
+          "paths": [
+            {
+              "d": "M2 2h32v32H2z",
+              "fill": "accent"
+            },
+            {
+              "d": "M8 8h6v20H8zM22 8h6v20h-6zM14 8h6l8 20h-6z",
+              "fill": "#0C060A"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nte-c023-crimson-pulse",
+      "name": {
+        "es": "NTE • Crimson Pulse",
+        "en": "NTE • Crimson Pulse"
+      },
+      "colors": {
+        "accent": "#9F1239",
+        "onAccent": "#FFF1F2",
+        "background": "#080406",
+        "surface": "#14080C",
+        "surfaceHigh": "#1E1014",
+        "railPanel": "#0A0408",
+        "textPrimary": "#FFE4E6",
+        "textSecondary": "#FECDD3",
+        "focus": "#E11D48",
+        "onFocus": "#1A0508",
+        "outline": "#9F1239",
+        "border": "#BE123C"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-c023",
+          "fit": "top",
+          "dim": 0.56
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "nte-c023",
+          "path": "023.webp",
+          "sha256": "da5e110b6aef121e296ae92d758129c5860df120d32366c493fe29c72079dcce",
+          "bytes": 113422
+        }
+      ],
+      "adjustable": {
+        "background": true
+      },
+      "logo": {
+        "wordmark": {
+          "size": [
+            100,
+            36
+          ],
+          "paths": [
+            {
+              "d": "M4 4h6v28H4zM22 4h6v28h-6zM10 4h6l12 28h-6zM32 4h28v6H32zM42 4h8v28h-8zM66 4h6v28h-6zM66 4h24v6H66zM66 15h18v6H66zM66 26h24v6H66z",
+              "fill": "textPrimary"
+            }
+          ]
+        },
+        "mark": {
+          "size": [
+            36,
+            36
+          ],
+          "paths": [
+            {
+              "d": "M2 2h32v32H2z",
+              "fill": "accent"
+            },
+            {
+              "d": "M8 8h6v20H8zM22 8h6v20h-6zM14 8h6l8 20h-6z",
+              "fill": "#080406"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nte-c024-golden-veil",
+      "name": {
+        "es": "NTE • Golden Veil",
+        "en": "NTE • Golden Veil"
+      },
+      "colors": {
+        "accent": "#B45309",
+        "onAccent": "#FFFBEB",
+        "background": "#0A0804",
+        "surface": "#161208",
+        "surfaceHigh": "#221A0C",
+        "railPanel": "#0C0A06",
+        "textPrimary": "#FEF3C7",
+        "textSecondary": "#FCD34D",
+        "focus": "#D97706",
+        "onFocus": "#1A0A00",
+        "outline": "#92400E",
+        "border": "#B45309"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-c024",
+          "fit": "top",
+          "dim": 0.54
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "nte-c024",
+          "path": "024.webp",
+          "sha256": "4935fbb72ad5f585890347d7b7303ea27491a5aa1170e966123395314378e35a",
+          "bytes": 120242
+        }
+      ],
+      "adjustable": {
+        "background": true
+      },
+      "logo": {
+        "wordmark": {
+          "size": [
+            100,
+            36
+          ],
+          "paths": [
+            {
+              "d": "M4 4h6v28H4zM22 4h6v28h-6zM10 4h6l12 28h-6zM32 4h28v6H32zM42 4h8v28h-8zM66 4h6v28h-6zM66 4h24v6H66zM66 15h18v6H66zM66 26h24v6H66z",
+              "fill": "textPrimary"
+            }
+          ]
+        },
+        "mark": {
+          "size": [
+            36,
+            36
+          ],
+          "paths": [
+            {
+              "d": "M2 2h32v32H2z",
+              "fill": "accent"
+            },
+            {
+              "d": "M8 8h6v20H8zM22 8h6v20h-6zM14 8h6l8 20h-6z",
+              "fill": "#0A0804"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "capabilities": [
+    "screen"
+  ],
+  "screen": {
+    "label": "Susejing NTE Clean Part 3",
+    "labelEn": "Susejing NTE Clean Part 3",
+    "icon": "palette",
+    "menuOpens": "screen",
+    "opensFrom": [
+      "menu",
+      "settings"
+    ]
+  }
+}
